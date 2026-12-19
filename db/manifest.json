@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "version": 202612190915,
+ "generated": "2026-12-19T09:15:08Z",
+ "source": "MalwareBazaar, URLhaus (abuse.ch)",
+ "files": [
+  {
+   "name": "threats.bin",
+   "sha256": "1d968d7d2b63681633ffbf7627eaa43d1cc8523b9fa3204d865d18272acfcea8",
+   "count": 97913
+  },
+  {
+   "name": "certs.bin",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "count": 0
+  },
+  {
+   "name": "domains.txt",
+   "sha256": "f1a2adffe06de73109b82217a30dae1d94885e4d8615fe57fe48d6e0ca5752a0",
+   "count": 1551
+  }
+ ]
+}
